@@ -1,0 +1,14 @@
+D:\HocC#\BaitapQuanLySanPham\BaitapQuanLySanPham\bin\Debug\net8.0\BaitapQuanLySanPham.exe
+D:\HocC#\BaitapQuanLySanPham\BaitapQuanLySanPham\bin\Debug\net8.0\BaitapQuanLySanPham.deps.json
+D:\HocC#\BaitapQuanLySanPham\BaitapQuanLySanPham\bin\Debug\net8.0\BaitapQuanLySanPham.runtimeconfig.json
+D:\HocC#\BaitapQuanLySanPham\BaitapQuanLySanPham\bin\Debug\net8.0\BaitapQuanLySanPham.dll
+D:\HocC#\BaitapQuanLySanPham\BaitapQuanLySanPham\bin\Debug\net8.0\BaitapQuanLySanPham.pdb
+D:\HocC#\BaitapQuanLySanPham\BaitapQuanLySanPham\obj\Debug\net8.0\BaitapQuanLySanPham.GeneratedMSBuildEditorConfig.editorconfig
+D:\HocC#\BaitapQuanLySanPham\BaitapQuanLySanPham\obj\Debug\net8.0\BaitapQuanLySanPham.AssemblyInfoInputs.cache
+D:\HocC#\BaitapQuanLySanPham\BaitapQuanLySanPham\obj\Debug\net8.0\BaitapQuanLySanPham.AssemblyInfo.cs
+D:\HocC#\BaitapQuanLySanPham\BaitapQuanLySanPham\obj\Debug\net8.0\BaitapQuanLySanPham.csproj.CoreCompileInputs.cache
+D:\HocC#\BaitapQuanLySanPham\BaitapQuanLySanPham\obj\Debug\net8.0\BaitapQuanLySanPham.dll
+D:\HocC#\BaitapQuanLySanPham\BaitapQuanLySanPham\obj\Debug\net8.0\refint\BaitapQuanLySanPham.dll
+D:\HocC#\BaitapQuanLySanPham\BaitapQuanLySanPham\obj\Debug\net8.0\BaitapQuanLySanPham.pdb
+D:\HocC#\BaitapQuanLySanPham\BaitapQuanLySanPham\obj\Debug\net8.0\BaitapQuanLySanPham.genruntimeconfig.cache
+D:\HocC#\BaitapQuanLySanPham\BaitapQuanLySanPham\obj\Debug\net8.0\ref\BaitapQuanLySanPham.dll
